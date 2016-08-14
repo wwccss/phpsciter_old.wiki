@@ -1,4 +1,4 @@
-# Welcome to the phpsciter wiki!
+# Welcome to the phpsciter project!
 
 * [About](About)
 * [Stories](Stories)
