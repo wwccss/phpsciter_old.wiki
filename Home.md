@@ -2,4 +2,3 @@
 
 * [About](About)
 * [Stories](Stories)
-* [Sprints](Sprints)
