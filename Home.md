@@ -1,5 +1,5 @@
-Welcome to the phpsciter wiki!
+# Welcome to the phpsciter wiki!
 
-About the phpsciter project.
-Stories
-Sprints
+* [About](About)
+* [Stories](Stories)
+* [Sprints](Sprints)
