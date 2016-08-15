@@ -4,14 +4,14 @@
 * Import the code to Github.
 * Release a demo package for Windows and PHP7.
 
-### 0.2: Use PHP function to response the GUI event.[2016/8/26]
+### 0.2: Implement class interface for PHPSciter extension.[2016/9/2]
+
+* Implement class interface for PHPSciter extension.
+
+### 0.3: Use PHP function to response the GUI event.[2016/8/26]
 
 * PHP developer can define a PHP function to response the GUI event.
 * Front develper can specify a PHP function to response the GUI event.
-
-### 0.3: Implement class interface for PHPSciter extension.[2016/9/2]
-
-* Implement class interface for PHPSciter extension.
 
 ### 0.4: Support PHP 5.6 [2016/9/16]
 
