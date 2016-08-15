@@ -23,4 +23,9 @@
 * Write demo codes to use PHPSciter.
 * Support linux(only PHP7).
 
+### 0.6 todo
+* Build .php to exe. 
+* When Sciter GUI window close, exit the PHP script.
+* After a Sciter GUI window run, run other PHP codes, fox example: socket.
+
 
