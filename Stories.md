@@ -1,6 +1,6 @@
 ### version 0.1: The PHPSciter Hello world! 
 * Support PHP7 version.
-* Can bind the Sciter SDK and run a Hello world windows from PHP. 
+* Can bind the Sciter SDK and run a Hello world window from PHP. 
 * Import the code to Github.
 * Release a demo package for Windows and PHP7.
 
